@@ -1,0 +1,27 @@
+# Secrets and local settings
+.env
+
+# Per-installation data: accounts database, keys, user workspaces (resumes, logins, jobs)
+storage/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Logs and editor files
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Environment files for hosting (contain secrets)
+*.env.local
+
+# End-to-end test screenshots
+backend/tests_e2e/artifacts/
+
+# Personal notes, kept on this PC only
+INTERVIEW_GUIDE.md
