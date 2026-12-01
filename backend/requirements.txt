@@ -1,0 +1,15 @@
+playwright>=1.45
+google-genai>=2.33,<3
+google-api-python-client>=2.130
+google-auth-oauthlib>=1.2
+cryptography>=42
+pypdf>=4.2
+python-dotenv>=1.0
+requests>=2.31
+fastapi>=0.110
+uvicorn>=0.29
+python-multipart>=0.0.9
+sqlalchemy>=2.0
+psycopg[binary]>=3.1
+bcrypt>=4.1
+pyjwt>=2.8
