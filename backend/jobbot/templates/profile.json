@@ -1,0 +1,78 @@
+{
+  "_help": "Facts the agent may use on application forms. It never invents anything that is not here or in the chosen resume.",
+  "personal": {
+    "first_name": "",
+    "middle_name": "",
+    "last_name": "",
+    "full_name": "",
+    "phone_country_code": "",
+    "phone": "",
+    "personal_email": "",
+    "linkedin": "",
+    "github": "",
+    "portfolio": ""
+  },
+  "address": {
+    "line1": "",
+    "city": "",
+    "state": "",
+    "postal_code": "",
+    "country": "India"
+  },
+  "education": [
+    {
+      "school": "",
+      "degree": "",
+      "field": "",
+      "start": "",
+      "end": "",
+      "grade": "",
+      "currently_studying": false
+    }
+  ],
+  "experience": [
+    {
+      "company": "",
+      "title": "",
+      "start": "",
+      "end": "",
+      "location": "",
+      "current": false
+    }
+  ],
+  "total_years_experience": 0,
+  "work_preferences": {
+    "job_types": [
+      "internship",
+      "full_time"
+    ],
+    "work_types": [
+      "onsite",
+      "hybrid",
+      "remote"
+    ],
+    "willing_to_relocate": "",
+    "earliest_start_date": "",
+    "notice_period_days": "",
+    "expected_salary_min_lpa": "",
+    "expected_salary_max_lpa": "",
+    "salary_negotiable": true,
+    "expected_stipend_per_month": 0,
+    "current_pay_per_month": "",
+    "currency": "INR"
+  },
+  "authorization": {
+    "citizenship": "",
+    "authorized_to_work_in_india": "",
+    "needs_sponsorship_outside_india": ""
+  },
+  "eeo": {
+    "gender": "Prefer not to say",
+    "disability": "Prefer not to say"
+  },
+  "misc": {
+    "how_did_you_hear": "LinkedIn",
+    "languages": [],
+    "willing_to_take_assessment": ""
+  }
+}

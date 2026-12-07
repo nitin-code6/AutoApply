@@ -1,0 +1,38 @@
+{
+  "_help": {
+    "job_types": "any of: internship, full_time, contract, part_time",
+    "experience": "years of experience you want to target; jobs asking for more than max_years are skipped",
+    "locations": "name is a LinkedIn location (e.g. India, Bengaluru, Worldwide); work_types any of: onsite, hybrid, remote",
+    "roles": "one entry per resume. Any field from defaults can be overridden inside a role. Set enabled to false to pause a role.",
+    "exclude_title_words": "your own extra words that skip a job title (e.g. sales, night shift); senior titles (senior, lead, principal, ...) are skipped automatically for searches under 3 years of experience"
+  },
+  "defaults": {
+    "job_types": [
+      "internship",
+      "full_time"
+    ],
+    "experience": {
+      "min_years": 0,
+      "max_years": 1
+    },
+    "locations": [
+      {
+        "name": "India",
+        "work_types": [
+          "onsite",
+          "hybrid",
+          "remote"
+        ]
+      },
+      {
+        "name": "Worldwide",
+        "work_types": [
+          "remote"
+        ]
+      }
+    ],
+    "posted_within_hours": 168,
+    "exclude_title_words": []
+  },
+  "roles": []
+}
