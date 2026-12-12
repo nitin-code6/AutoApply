@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>AutoApply</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3.5 11.2 20 4l-7.2 16.5-2.3-7z"/><path d="M10.5 13.5 20 4"/></svg></span>
+    <span class="brand"><b>AutoApply</b><small>Chrome extension</small></span>
+    <span id="who" class="who"></span>
+  </header>
+
+  <section id="connect" hidden>
+    <h1>Connect this Chrome</h1>
+    <p class="muted">It then applies to your waiting Easy Apply jobs here, with this Chrome's LinkedIn login. AutoApply never asks
+      for your LinkedIn password.</p>
+    <ol class="steps">
+      <li><span>1</span>Open <b>Setup</b> in AutoApply</li>
+      <li><span>2</span>Press <b>Create connection code</b>, then <b>Copy</b></li>
+      <li><span>3</span>Paste it below and press <b>Connect</b></li>
+    </ol>
+    <label>Connection code<input id="code" type="password" placeholder="Paste the code from the Setup page"
+      autocomplete="off" spellcheck="false"></label>
+    <button class="primary" id="btn-connect">Connect</button>
+    <p class="error" id="connect-error" hidden></p>
+  </section>
+
+  <section id="main" hidden>
+    <div class="live" id="live">
+      <span class="live-dot" aria-hidden="true"></span>
+      <p class="status" id="status" aria-live="polite">Idle</p>
+      <button class="stop" id="btn-stop" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/></svg>Stop</button>
+    </div>
+    <div class="stats">
+      <div><span>Applied today</span><b id="applied">0/0</b><i class="bar"><i id="applied-bar"></i></i></div>
+      <div><span>Waiting</span><b id="queued">0</b><small>Easy Apply jobs in line</small></div>
+    </div>
+    <button class="primary wide" id="btn-dashboard">Open AutoApply</button>
+    <p class="muted small">Start it from AutoApply (the Start button at the top). With daily runs on, it applies by itself while
+      Chrome is open. Keep Chrome signed in to LinkedIn.</p>
+    <label class="switch"><input type="checkbox" id="show" role="switch"><span>Show the LinkedIn window while applying</span></label>
+    <div class="recent" id="recent-box" hidden><p class="group">Applied by the bot</p><ul id="recent"></ul></div>
+    <p class="small links"><button class="link" id="btn-tab">Open in a tab</button>
+      <button class="link danger" id="btn-disconnect">Disconnect</button></p>
+  </section>
+  <script src="popup.js"></script>
+</body>
+</html>
