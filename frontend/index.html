@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AutoApply · Job applications, sent for you every day</title>
+  <meta name="description" content="AutoApply finds LinkedIn jobs that match your resumes, applies with Easy Apply, and reaches out to recruiters for you.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232952cc'/%3E%3Cpath d='M7.5 15.2 24 8l-7.2 16.5-2.3-7zM14.5 17.5 24 8' fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <script type="module" src="js/lib/theme.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="/"><span class="logo-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M3.5 11.2 20 4l-7.2 16.5-2.3-7z"/><path d="M10.5 13.5 20 4"/></svg></span>AutoApply</a>
+      <nav class="site-nav"><a href="#features">Features</a><a href="#how">How it works</a><a href="/docs">Docs</a><a href="/about">About</a></nav>
+      <div class="header-actions">
+        <button class="btn icon-btn" id="theme"></button>
+        <a class="btn" href="/login" id="signin">Sign in</a>
+        <a class="btn btn-primary" href="/signup" id="cta-top">Get started free</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <div>
+          <span class="eyebrow">Free while in early access</span>
+          <h1>Job applications, sent for you every day.</h1>
+          <p class="lead">AutoApply searches LinkedIn, scores every job against your resumes, applies with the best one in your own
+            Chrome, and emails the recruiter a short note.</p>
+          <div class="cta">
+            <a class="btn btn-primary btn-lg" href="/signup" id="cta-main">Create a free account <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+            <a class="btn btn-lg btn-play" href="media/setup-guide.mp4" data-video><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>Watch the 5-minute setup</a>
+          </div>
+          <ul class="trust">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Free to use</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Any field, not only tech</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Never asks for your LinkedIn password</li>
+          </ul>
+        </div>
+        <div class="preview" aria-hidden="true">
+          <div class="preview-bar"><span class="pv-spin"></span><b>Applying</b><span class="pv-now">Data Analyst at Acme Analytics · step 4 of 5</span><span class="tag tag-ok pv-count">10 of 50 today</span></div>
+          <div class="preview-body">
+            <div class="preview-sum">
+              <div><small>Applied today</small><b>10</b></div>
+              <div><small>Recruiters emailed</small><b>4</b></div>
+              <div><small>New matches</small><b>28</b></div>
+            </div>
+            <div class="preview-row"><span class="pv-tile">G</span><div><b>Business Analyst</b><small>Globex · Pune</small></div><span class="pv-score hi">93</span><span class="tag tag-ok">Applied</span></div>
+            <div class="preview-row"><span class="pv-tile">A</span><div><b>Data Analyst</b><small>Acme Analytics · Bengaluru</small></div><span class="pv-score hi">88</span><span class="tag tag-info">Applying</span></div>
+            <div class="preview-row"><span class="pv-tile">H</span><div><b>Founding Cloud Intern</b><small>Honest Cyber · Remote</small></div><span class="pv-score hi">85</span><span class="tag tag-ok">Recruiter emailed</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="works-with" aria-label="Works with">
+      <div class="wrap"><span class="ww-label">Works with</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/></svg>LinkedIn</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Gmail</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6M10 14 21 3M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>Chrome</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg>Gemini</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L3 21l1.9-6.4A8 8 0 1 1 21 12z"/></svg>Telegram</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>WhatsApp</span></div>
+    </div>
+
+    <section class="block" id="features">
+      <div class="wrap">
+        <div class="section-head"><h2>Everything a focused job search needs</h2>
+          <p>For students and early-career job seekers in any field, from engineering and finance to sales and design, who want quality applications, not spam.</p></div>
+        <div class="features">
+          <div class="feature"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></div>
+            <h3>Daily job search</h3><p>Searches LinkedIn for your titles, locations and experience level, newest jobs first. Checks every hour to catch jobs soon after they are posted.</p></div>
+          <div class="feature"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h6"/></svg></div>
+            <h3>The right resume, every time</h3><p>Upload several resumes. Each job is scored against all of them and the best match is sent.</p></div>
+          <div class="feature"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg></div>
+            <h3>Easy Apply, filled for you</h3><p>Answers forms from your profile. New questions are asked once and remembered for every future application.</p></div>
+          <div class="feature"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></div>
+            <h3>Recruiter outreach</h3><p>Finds published recruiter emails and phone numbers, then sends a short personal note with your resume attached.</p></div>
+          <div class="feature"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg></div>
+            <h3>Apply-yourself list</h3><p>Jobs on company websites are listed with the link, the best resume and ready-to-paste answers.</p></div>
+          <div class="feature"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div>
+            <h3>Private by design</h3><p>Your keys are encrypted and never shown. Every account has its own separate data.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="block" id="how">
+      <div class="wrap">
+        <div class="section-head"><h2>How it works</h2><p>Set it up once in about 15 minutes. After that it runs on its own. <a href="media/setup-guide.mp4" data-video>Watch the 5-minute setup guide</a>.</p></div>
+        <div class="steps">
+          <div class="step"><h3>Create your account</h3><p>Sign up with your email or Google, upload your resumes and fill in your profile.</p></div>
+          <div class="step"><h3>Connect your tools</h3><p>Add a free AI key, connect Gmail to email recruiters, and add the Chrome extension.</p></div>
+          <div class="step"><h3>Let it run</h3><p>Press Start or schedule daily runs; new jobs are also checked every hour. Check results, answer new questions, and track every application.</p></div>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="block" id="faq">
+      <div class="wrap faq-wrap">
+        <div class="section-head"><h2>Questions people ask</h2>
+          <p>Short answers. The <a href="/docs">documentation</a> has every detail.</p></div>
+        <div class="qa-list">
+          <details class="qa"><summary>Is AutoApply free?</summary><p>Yes. It is free while in early access, and everything it uses has a free tier: a Google AI key, your Gmail, and optionally Hunter.io.</p></details>
+          <details class="qa"><summary>Does AutoApply need my LinkedIn password?</summary><p>No. Searching uses LinkedIn's public job pages. Applying happens in your own Chrome through the AutoApply extension, with the LinkedIn login you already use.</p></details>
+          <details class="qa"><summary>Which fields does it work for?</summary><p>Any field: every branch of engineering, finance, sales, design, operations, tech and more. You choose the job titles, places and experience level for each resume.</p></details>
+          <details class="qa"><summary>What if a form asks something it doesn't know?</summary><p>It never guesses. The question appears on your Questions page (and on Telegram, if connected). You answer once, and the answer is reused on every later form.</p></details>
+          <details class="qa"><summary>How many applications does it send?</summary><p>As many as you allow: you set a daily limit overall and per resume. Only good matches are applied to; the rest are skipped or listed for you to apply yourself.</p></details>
+          <details class="qa"><summary>How soon does it find a new job?</summary><p>AutoApply looks for jobs just posted about every hour from 8:00 to 22:00, India time. You can turn this off in Settings.</p></details>
+          <details class="qa"><summary>Does it apply to unpaid internships?</summary><p>No. Jobs and internships whose post says they are unpaid are skipped. You can turn this off in Settings, or pick one yourself.</p></details>
+          <details class="qa"><summary>Who can see my data?</summary><p>Only you. Each account has its own separate data, keys are encrypted, and the site owner sees only counts. Community posts show your first name and last initial.</p></details>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="cta-band">
+      <div class="wrap">
+        <div><h2>Set it up once. AutoApply applies every day.</h2><p>Setup takes about 15 minutes.</p></div>
+        <div class="cta"><a class="btn btn-primary btn-lg" href="/signup" id="cta-end">Create a free account</a>
+          <a class="btn btn-lg" href="/docs">Read the documentation</a></div>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="video-dialog" id="video-dialog" aria-label="AutoApply setup guide">
+    <div class="video-dialog-head"><b>Setup guide</b><span>5 minutes</span>
+      <button class="btn icon-btn" type="button" data-close aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+        stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button></div>
+    <video controls preload="none" playsinline width="1280" height="720" poster="media/setup-guide-poster.jpg">
+      <source src="media/setup-guide.mp4" type="video/mp4">
+    </video>
+    <p class="video-dialog-note">Recorded on the current AutoApply. All names, emails and jobs in it are made up.</p>
+  </dialog>
+
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-brand"><a class="logo" href="/"><span class="logo-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M3.5 11.2 20 4l-7.2 16.5-2.3-7z"/><path d="M10.5 13.5 20 4"/></svg></span>AutoApply</a>
+          <p>Finds jobs that fit your resume, applies for you, and emails the recruiter. For every field.</p></div>
+        <nav class="footer-cols" aria-label="Footer">
+          <div><h4>Product</h4><a href="/#features">Features</a><a href="/#how">How it works</a><a href="/about">About</a><a href="/docs">Documentation</a><a href="/signup">Create an account</a><a href="/login">Sign in</a></div>
+          <div><h4>Legal</h4><a href="/privacy">Privacy policy</a><a href="/terms">Terms of use</a></div>
+          <div><h4>Contact</h4><a href="mailto:nitbit710@gmail.com">Email</a><a href="https://linkedin.com/in/nitbit07" target="_blank" rel="noopener">LinkedIn</a></div>
+        </nav>
+      </div>
+      <div class="footer-bottom"><span>&copy; 2026 AutoApply. Built by Nitin Kumar.</span><span class="footer-social"><a href="mailto:nitbit710@gmail.com" aria-label="Email" title="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a><a href="https://linkedin.com/in/nitbit07" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg></a></span></div>
+    </div>
+  </footer>
+
+  <script type="module">
+    import { bindToggle } from './js/lib/theme.js';
+    bindToggle(document.getElementById('theme'));
+    // Already signed in: point the buttons at the app.
+    fetch('/api/auth/status').then((r) => r.json()).then((r) => {
+      if (!r.signed_in) return;
+      document.getElementById('signin').hidden = true;
+      for (const id of ['cta-top', 'cta-main', 'cta-end']) {
+        const a = document.getElementById(id);
+        a.href = '/app';
+        a.textContent = 'Open the app';
+      }
+    }).catch(() => {}).finally(() => document.documentElement.classList.add('auth-known'));
+
+    // The setup guide plays in a dialog, so the page stays short.
+    const dialog = document.getElementById('video-dialog');
+    const player = dialog.querySelector('video');
+    document.querySelectorAll('[data-video]').forEach((a) => a.addEventListener('click', (e) => {
+      e.preventDefault();
+      dialog.showModal();
+      player.play().catch(() => {});
+    }));
+    const close = () => { player.pause(); dialog.close(); };
+    dialog.querySelector('[data-close]').addEventListener('click', close);
+    dialog.addEventListener('click', (e) => { if (e.target === dialog) close(); });
+    dialog.addEventListener('close', () => player.pause());
+    if (location.hash === '#video') dialog.showModal();  // linked from the app's Setup page
+  </script>
+</body>
+</html>
