@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AutoApply Documentation</title>
+  <meta name="description" content="How AutoApply works, step by step: get started, add the Chrome extension, and follow your jobs.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%232952cc'/%3E%3Cpath d='M7.5 15.2 24 8l-7.2 16.5-2.3-7zM14.5 17.5 24 8' fill='none' stroke='white' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <script type="module" src="js/lib/theme.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Inter+Tight:wght@600;700&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/site.css">
+  <link rel="stylesheet" href="css/docs.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="/"><span class="logo-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M3.5 11.2 20 4l-7.2 16.5-2.3-7z"/><path d="M10.5 13.5 20 4"/></svg></span>AutoApply</a>
+      <nav class="site-nav"><a href="/#features">Features</a><a href="/#how">How it works</a><a href="/docs" aria-current="page">Docs</a><a href="/about">About</a></nav>
+      <div class="header-actions">
+        <button class="btn icon-btn" id="theme"></button>
+        <a class="btn" href="/login" id="signin">Sign in</a>
+        <a class="btn btn-primary" href="/signup" id="cta-top">Get started free</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="docs wrap">
+    <aside class="docs-nav" aria-label="Contents">
+      <div class="docs-search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input type="search" id="docs-q" placeholder="Search the docs" aria-label="Search the docs" autocomplete="off"></div>
+            <nav id="toc">
+        <p class="toc-group">Get started</p>
+        <a href="#overview">How it works</a>
+        <a href="#start">Set up in 15 minutes</a>
+        <a href="#extension">Chrome extension</a>
+        <a href="#setup">Other setup</a>
+        <p class="toc-group">Using AutoApply</p>
+        <a href="#running">Every day</a>
+        <a href="#results">Your jobs</a>
+        <a href="#resume-check">Resume check</a>
+        <a href="#questions">New questions</a>
+        <a href="#tracker">Tracker</a>
+        <a href="#settings">Settings</a>
+        <a href="#community">Community</a>
+        <p class="toc-group">Help</p>
+        <a href="#privacy">Privacy</a>
+        <a href="#help">Common problems</a>
+      </nav>
+    </aside>
+
+    <main class="docs-body">
+      <section id="overview">
+        <p class="docs-kicker">Documentation</p>
+        <h1>How AutoApply works</h1>
+        <p class="lead">AutoApply finds jobs that fit your resumes, applies for you, and emails the recruiter. It works for
+          any field, and asks you only what it doesn't know.</p>
+        <ol class="flow">
+          <li><span class="flow-n">1</span><b>Search</b><span>Finds new LinkedIn jobs for your titles and places</span></li>
+          <li><span class="flow-n">2</span><b>Score</b><span>Rates each job and picks your best resume</span></li>
+          <li><span class="flow-n">3</span><b>Apply</b><span>The Chrome extension sends Easy Apply for you</span></li>
+          <li><span class="flow-n">4</span><b>Email</b><span>Writes to the recruiter with the right resume</span></li>
+          <li><span class="flow-n">5</span><b>Track</b><span>Shows replies, interviews and offers</span></li>
+        </ol>
+      </section>
+
+      <section id="start">
+        <h2>Get started</h2>
+        <p>About 15 minutes, once. The Home page checklist shows what's left, with a <b>Set up</b> button for each item.</p>
+        <figure class="video-card">
+          <video controls preload="none" playsinline width="1280" height="720" poster="/media/setup-guide-poster.jpg">
+            <source src="/media/setup-guide.mp4" type="video/mp4">
+          </video>
+          <figcaption>Setup guide and tour, 5 minutes: setup, a first search, and every page. All names, emails and jobs are made up.</figcaption>
+        </figure>
+        <ol class="flow flow-steps">
+          <li><span class="flow-n">1</span><b>Create an account</b><span>Email code or Google</span></li>
+          <li><span class="flow-n">2</span><b>Add an AI key</b><span>Free, from Google AI Studio</span></li>
+          <li><span class="flow-n">3</span><b>Connect Gmail</b><span>To email recruiters</span></li>
+          <li><span class="flow-n">4</span><b>Add the extension</b><span>Applies in your Chrome</span></li>
+          <li><span class="flow-n">5</span><b>Upload resumes</b><span>Any field; check the job titles</span></li>
+          <li><span class="flow-n">6</span><b>Fill your profile</b><span>Fields marked <span class="req-star">*</span></span></li>
+          <li class="flow-end"><span class="flow-n">7</span><b>Press Start</b><span>New jobs are then checked every hour</span></li>
+        </ol>
+        <h3>Where to search</h3>
+        <p>Each resume searches the places you list under <b>Search settings</b> on <b>Resumes &amp; roles</b>: India, Worldwide,
+          or any country, each with On-site, Hybrid or Remote. Under India you can also add up to 10 cities or towns (type
+          to find any of them, with its state) and how far around each one to look. With no cities, all of India is searched;
+          each city added is a separate search, so a run takes a little longer.</p>
+        <p class="muted" style="font-size:13px">The list of Indian cities and towns comes from
+          <a href="https://www.geonames.org/" target="_blank" rel="noopener">GeoNames</a>, licensed under CC BY 4.0.</p>
+      </section>
+
+      <section id="extension">
+        <h2>Add the Chrome extension</h2>
+        <p>Easy Apply happens in your own Chrome, with the LinkedIn login you already use. AutoApply never asks for your
+          LinkedIn password.</p>
+        <ol class="flow flow-steps">
+          <li><span class="flow-n">1</span><b>Download</b><span>On Setup, under Chrome extension</span></li>
+          <li><span class="flow-n">2</span><b>Unzip</b><span>Keep the folder; don't delete it</span></li>
+          <li><span class="flow-n">3</span><b>Open <code>chrome://extensions</code></b><span>Turn on Developer mode</span></li>
+          <li><span class="flow-n">4</span><b>Load unpacked</b><span>Pick the folder with manifest.json</span></li>
+          <li><span class="flow-n">5</span><b>Click the AutoApply icon</b><span>A AutoApply tab opens</span></li>
+          <li class="flow-end"><span class="flow-n">6</span><b>Paste your code</b><span>Create a code on Setup, copy it, then Connect</span></li>
+        </ol>
+        <div class="callout">Keep Chrome open and signed in to LinkedIn while it applies. Treat the code like a password.</div>
+      </section>
+
+      <section id="setup">
+        <h2>The other setup items</h2>
+        <dl class="docs-list">
+          <dt>AI key <span>required</span></dt>
+          <dd>Get a free key at <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener">Google AI Studio</a>,
+            paste it, then <b>Save</b> and <b>Test</b>.</dd>
+          <dt>Gmail <span>required</span></dt>
+          <dd>Click <b>Connect Gmail</b> and allow sending. Used only to email recruiters.</dd>
+          <dt>Hunter.io <span>optional</span></dt>
+          <dd>Finds recruiter emails when nothing else does. Free plan: 25 searches a month.</dd>
+          <dt>Phone alerts <span>optional</span></dt>
+          <dd>A Telegram message when AutoApply needs you.</dd>
+        </dl>
+      </section>
+
+      <section id="running">
+        <h2>Every day</h2>
+        <p>Press <b>Start</b> at the top of any page, or turn on <b>Run every day</b> in Settings. Then:</p>
+        <ol class="flow">
+          <li><span class="flow-n">1</span><b>AutoApply searches</b><span>On the server, even with this page closed</span></li>
+          <li><span class="flow-n">2</span><b>The extension applies</b><span>In your Chrome, up to your daily limit</span></li>
+          <li><span class="flow-n">3</span><b>Recruiters get an email</b><span>From your Gmail, with the job's resume</span></li>
+          <li class="flow-end"><span class="flow-n">4</span><b>You see it all</b><span>Home, Jobs and Tracker</span></li>
+        </ol>
+        <h3>Apply to jobs soon after they are posted</h3>
+        <p>Once you are set up, AutoApply looks every hour for jobs posted since its last check. This is on by default.</p>
+        <ol class="flow">
+          <li><span class="flow-n">1</span><b>It searches</b><span>Every hour, jobs just posted</span></li>
+          <li><span class="flow-n">2</span><b>It scores them</b><span>Against your resumes</span></li>
+          <li><span class="flow-n">3</span><b>The extension applies</b><span>Keep Chrome open</span></li>
+          <li class="flow-end"><span class="flow-n">4</span><b>You see it all</b><span>On Home and Activity log</span></li>
+        </ol>
+        <p>It checks from 8:00 to 22:00, India time, and the first check each morning also covers the night. Each check opens up to
+          15 new jobs. Your match score and daily limits still apply, and with <b>Apply automatically</b> off the jobs wait on the
+          Jobs page. Accounts take turns, so a check can start later when many people use it. You can use it with or without
+          <b>Run every day</b>. It uses more of your free AI limit.
+          To turn it off, open <b>Settings</b>, switch off <b>Check for new jobs every hour</b> under Daily schedule, and save.</p>
+        <div class="callout"><b>Stop</b> on the Home page stops both the search and the extension. The extension then waits an hour before it
+          starts by itself again, unless you press <b>Start</b> or a daily run is due.</div>
+      </section>
+
+      <section id="resume-check">
+        <h2>Resume check</h2>
+        <p>On <b>Resumes &amp; roles</b>, click <b>Resume check</b> on a resume. The AI reads it like a recruiter and compares it
+          with the jobs AutoApply found for it.</p>
+        <ol class="flow">
+          <li><span class="flow-n">1</span><b>Score</b><span>Out of 100: content, keywords, format</span></li>
+          <li><span class="flow-n">2</span><b>Top fixes</b><span>Most important first, with an example</span></li>
+          <li><span class="flow-n">3</span><b>Stronger lines</b><span>Your weak lines rewritten; copy them</span></li>
+          <li class="flow-end"><span class="flow-n">4</span><b>Missing skills</b><span>What your jobs ask for, with real counts</span></li>
+        </ol>
+        <div class="callout">Suggestions only: your file is never changed. Add only skills you really have. Edit the resume in Word,
+          upload it again, then check again. Run a search first so it can compare with real jobs.</div>
+      </section>
+
+      <section id="results">
+        <h2>Your jobs</h2>
+        <p>Click a job's title to see everything about it: why it matched, the resume used, the recruiter and the emails sent. <b>Check my resume against this job</b> shows what matches, what's missing, keywords to add and edits to make. Click a job's score to see why it got that score. Jobs left out (a low score, an unpaid job, or a title, company, place or years rule) are under the <b>Not a match</b> filter, with the reason; <b>Apply anyway</b> puts one back. Every job shows the resume to use; click it to download. Skipped or marked a job as applied by mistake? Click <b>Undo</b>.</p>
+        <div class="lanes">
+          <div class="lane">
+            <p class="lane-title">Easy Apply job</p>
+            <ol class="flow flow-col">
+              <li><b>The extension applies</b><span>Automatically, best score first</span></li>
+              <li class="flow-or"><b>Or apply yourself</b><span>Open and apply, then Mark as applied in the job's menu</span></li>
+            </ol>
+          </div>
+          <div class="lane">
+            <p class="lane-title">Company-site job</p>
+            <ol class="flow flow-col">
+              <li><b>Open and apply</b><span>On the company's site; Prepare answers helps</span></li>
+              <li><b>Counted as applied</b><span>As soon as you open it; Undo if you did not apply</span></li>
+            </ol>
+          </div>
+        </div>
+        <ol class="flow">
+          <li><span class="flow-n">1</span><b>Find recruiter</b><span>Any job, any time</span></li>
+          <li><span class="flow-n">2</span><b>Hiring contact found</b><span>HR, careers or a person; never info@</span></li>
+          <li class="flow-end"><span class="flow-n">3</span><b>Email sent</b><span>Your note and the job's resume</span></li>
+        </ol>
+        <p>Want the bot to do one first? Open the job's menu and choose <b>Let the bot apply next</b>. Everything it sent is on the
+          <b>Applied</b> tab, with everything you applied to yourself (filter by who applied).</p>
+        <p>Every email and WhatsApp note names the role, the company and the job ID, and greets the person by name when
+          it's known. On <b>HR contacts</b>, click where a contact was found (job post, profile, LinkedIn post, website) to
+          open that page; phone numbers show whose number it is.</p>
+      </section>
+
+      <section id="questions">
+        <h2>New questions</h2>
+        <ol class="flow">
+          <li><span class="flow-n">1</span><b>A form asks something new</b><span>For example, a certificate or notice period</span></li>
+          <li><span class="flow-n">2</span><b>You answer once</b><span>On the Questions page</span></li>
+          <li class="flow-end"><span class="flow-n">3</span><b>Reused everywhere</b><span>Even when worded differently; saved to your profile when it fits</span></li>
+        </ol>
+        <p>Don't want to answer one? Press <b>Skip question</b>: nothing is saved, and the jobs that need it are skipped.</p>
+        <p>Some forms ask for a photo. Add a clear, professional headshot once on the <b>Profile</b> page (JPG or PNG,
+          up to 5 MB) and AutoApply attaches it whenever a form asks; jobs that were waiting for a photo are tried again.</p>
+        <div class="callout">Prefer not to share a salary figure? Enter <b>0</b> as Expected CTC on Profile: forms then say
+          Negotiable. "Can you join immediately?" is always answered Yes.</div>
+      </section>
+
+      <section id="tracker">
+        <h2>Tracker</h2>
+        <p>Every application moves through <b>Applied</b>, <b>Replied</b>, <b>Interview</b> and <b>Offer</b> (or <b>Rejected</b>). Drag a card
+          to change it, or turn on reply detection to move cards from your emails: <b>Turn on</b>, allow reading in the
+          Google window, and you're back on the Tracker. It reads only emails about your applications.</p>
+        <p>Got an interview? Its card gets <b>Interview prep</b>: a short company brief, what they'll test, likely questions
+          with how to answer from your resume, questions to ask them, and what to revise.</p>
+      </section>
+
+      <section id="settings">
+        <h2>Settings</h2>
+        <dl class="docs-list">
+          <dt>Applying</dt><dd><b>Apply automatically</b> (on by default): runs search, then the extension applies. Off: runs only search, and the Easy Apply jobs wait on the Jobs page for you to open and apply, or remove. <b>Skip unpaid jobs</b> (on by default): leaves out jobs and internships whose post or form says unpaid, no stipend or equity only, also when only the first months are unpaid. A performance-based stipend counts as paid. Also: jobs per day, the lowest match score, and after how many days jobs not applied to move to Removed (7 by default; you can bring one back).</dd>
+          <dt>Daily schedule</dt><dd>When the daily search runs. Every run looks at jobs posted in the last hour first, then the last day, then your chosen period. <b>Check for new jobs every hour</b> (on by default) adds a small search each hour from 8:00 to 22:00 for jobs just posted.</dd>
+          <dt>Recruiter emails</dt><dd>On or off, and how many a day.</dd>
+          <dt>AI models and advanced</dt><dd>AI models, pacing and contact sources. The defaults suit most people.</dd><dt>Danger zone</dt><dd>Remove every job not applied to, or delete your account and everything in it.</dd>
+        </dl>
+      </section>
+
+      <section id="community">
+        <h2>Community</h2>
+        <p>Rate AutoApply and share with other users on the <b>Community</b> page. Everyone signed in can read posts, reply and
+          mark posts helpful. Your name shows as first name and last initial; your email is never shown.</p>
+        <ol class="flow">
+          <li><span class="flow-n">1</span><b>Achievement</b><span>An interview, an offer, a milestone</span></li>
+          <li><span class="flow-n">2</span><b>Experience</b><span>How it has worked for you</span></li>
+          <li><span class="flow-n">3</span><b>Suggestion</b><span>An idea to make it better</span></li>
+          <li class="flow-end"><span class="flow-n">4</span><b>Issue</b><span>The team is notified and marks it Planned or Fixed</span></li>
+        </ol>
+        <div class="callout">Never post passwords, keys or connection codes. For a private question, use Help.</div>
+      </section>
+
+      <section id="privacy">
+        <h2>Privacy</h2>
+        <ul>
+          <li>Your resumes, keys and jobs are yours alone. The site owner sees only counts.</li>
+          <li>Passwords and keys are encrypted and never shown.</li>
+          <li>AutoApply never asks for your LinkedIn password.</li>
+          <li>Gmail is send-only, unless you turn on reply detection.</li>
+        </ul>
+      </section>
+
+      <section id="help">
+        <h2>Help</h2>
+        <details class="faq"><summary>Nothing is being applied to</summary>
+          <p>Check the Home page checklist and press <b>Set up</b>. Then check that Chrome is open with the extension connected.</p></details>
+        <details class="faq"><summary>New jobs on LinkedIn are found too late</summary>
+          <p>In <b>Settings</b>, under <b>Daily schedule</b>, see that <b>Check for new jobs every hour</b> is on. Keep Chrome open so the extension can apply.</p></details>
+        <details class="faq"><summary>AutoApply says "Sign in to LinkedIn in your Chrome"</summary>
+          <p>Sign in on linkedin.com in that Chrome, then press <b>Start</b> again.</p></details>
+        <details class="faq"><summary>The extension says "file couldn't be accessed"</summary>
+          <p>Its folder was moved or deleted. Remove it in <code>chrome://extensions</code> and load the folder again.</p></details>
+        <details class="faq"><summary>AutoApply says "Daily free quota used up"</summary>
+          <p>The free AI tier has a daily limit. AutoApply carries on tomorrow, or add a Groq key as a backup.</p></details>
+        <h3 style="margin-top:28px">Still stuck?</h3>
+        <p>Write to Nitin Kumar, who builds AutoApply, or post on the Community page in the app.</p>
+        <div class="contact-list">
+            <a class="contact-item" href="mailto:nitbit710@gmail.com?subject=AutoApply"><span class="ci-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><span class="ci-text"><b>Email</b><span>nitbit710@gmail.com</span></span><span class="ci-go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
+            <a class="contact-item" href="https://linkedin.com/in/nitbit07" target="_blank" rel="noopener"><span class="ci-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg></span><span class="ci-text"><b>LinkedIn</b><span>Nitin Kumar</span></span><span class="ci-go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a>
+          </div>
+      </section>
+      <div class="docs-helpful" id="docs-helpful">Was this page helpful?
+        <button class="btn btn-sm" data-helpful="yes">Yes</button><button class="btn btn-sm" data-helpful="no">No</button></div>
+    </main>
+    <aside class="docs-onpage" aria-label="On this page"><p class="docs-onpage-title">On this page</p><nav id="onpage"></nav></aside>
+  </div>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <div class="footer-brand"><a class="logo" href="/"><span class="logo-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M3.5 11.2 20 4l-7.2 16.5-2.3-7z"/><path d="M10.5 13.5 20 4"/></svg></span>AutoApply</a>
+          <p>Finds jobs that fit your resume, applies for you, and emails the recruiter. For every field.</p></div>
+        <nav class="footer-cols" aria-label="Footer">
+          <div><h4>Product</h4><a href="/#features">Features</a><a href="/#how">How it works</a><a href="/about">About</a><a href="/docs">Documentation</a><a href="/signup">Create an account</a></div>
+          <div><h4>Legal</h4><a href="/privacy">Privacy policy</a><a href="/terms">Terms of use</a></div>
+          <div><h4>Contact</h4><a href="mailto:nitbit710@gmail.com">Email</a><a href="https://linkedin.com/in/nitbit07" target="_blank" rel="noopener">LinkedIn</a></div>
+        </nav>
+      </div>
+      <div class="footer-bottom"><span>&copy; 2026 AutoApply. Built by Nitin Kumar.</span><span class="footer-social"><a href="mailto:nitbit710@gmail.com" aria-label="Email" title="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a><a href="https://linkedin.com/in/nitbit07" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg></a></span></div>
+    </div>
+  </footer>
+
+  <script type="module">
+    import { bindToggle } from './js/lib/theme.js';
+    bindToggle(document.getElementById('theme'));
+    // Highlight the section being read in the contents list.
+    const links = [...document.querySelectorAll('#toc a')];
+    // On this page: the headings inside the section being read (or the section itself), each a jump link.
+    const onpage = document.getElementById('onpage');
+    const drawOnpage = (sec) => {
+      const heads = [...sec.querySelectorAll('h1, h2, h3')].filter((h) => h.textContent.trim());
+      onpage.innerHTML = heads.map((h, i) => {
+        if (!h.id) h.id = `${sec.id}-${i}`;
+        return `<a href="#${h.id}" class="${h.tagName === 'H3' ? 'sub' : ''}">${h.textContent.trim()}</a>`;
+      }).join('') + '<a href="#docs-helpful" class="sub">Was this page helpful?</a>';
+    };
+    const spy = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if (!e.isIntersecting) return;
+        links.forEach((a) => a.classList.toggle('active', a.getAttribute('href') === `#${e.target.id}`));
+        drawOnpage(e.target);
+      });
+    }, { rootMargin: '-20% 0px -70% 0px' });
+    drawOnpage(document.querySelector('.docs-body section'));
+    document.querySelectorAll('.docs-body section').forEach((s) => spy.observe(s));
+    // Search the docs: sections whose text matches stay in the contents list; Enter opens the first one.
+    const q = document.getElementById('docs-q');
+    const sections = [...document.querySelectorAll('.docs-body section')];
+    q.addEventListener('input', () => {
+      const t = q.value.trim().toLowerCase();
+      links.forEach((a) => {
+        const sec = document.getElementById(a.getAttribute('href').slice(1));
+        a.hidden = !!t && !(a.textContent + ' ' + (sec ? sec.textContent : '')).toLowerCase().includes(t);
+      });
+    });
+    q.addEventListener('keydown', (e) => {
+      if (e.key !== 'Enter') return;
+      const first = links.find((a) => !a.hidden);
+      if (first) location.hash = first.getAttribute('href');
+    });
+    // Was this page helpful? A thank-you, and for No a way to say what was missing.
+    document.querySelectorAll('[data-helpful]').forEach((b) => b.addEventListener('click', () => {
+      const box = document.getElementById('docs-helpful');
+      box.innerHTML = b.dataset.helpful === 'yes' ? 'Thanks for letting us know.'
+        : 'Thanks. Tell us what was missing: <a href="mailto:nitbit710@gmail.com?subject=AutoApply%20docs">email</a> or post on the Community page in the app.';
+    }));
+  </script>
+  <script type="module" src="js/lib/sitenav.js"></script>
+</body>
+</html>
