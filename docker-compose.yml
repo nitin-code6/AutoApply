@@ -1,0 +1,30 @@
+# AutoApply web version: the app plus Caddy, which serves it over https with a free automatic certificate.
+# Settings come from .env (created by deploy/install.sh).
+services:
+  app:
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    shm_size: "1gb"
+    volumes:
+      - jobbot-data:/data
+
+  caddy:
+    image: caddy:2
+    restart: unless-stopped
+    depends_on:
+      - app
+    ports:
+      - "80:80"
+      - "443:443"
+    environment:
+      - SITE_ADDRESS=${SITE_ADDRESS}
+    volumes:
+      - ./deploy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data
+      - caddy-config:/config
+
+volumes:
+  jobbot-data:
+  caddy-data:
+  caddy-config:
