@@ -1,0 +1,49 @@
+# Runs every test on each push and pull request: unit tests, end-to-end tests in a real browser,
+# and a build and test of the server image. A failure shows on the commit with screenshots attached.
+name: Tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  app:
+    name: Unit and end-to-end
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+          cache-dependency-path: backend/requirements.txt
+      - name: Install
+        run: |
+          pip install -r backend/requirements.txt
+          python -m playwright install --with-deps chromium
+      - name: Run tests
+        working-directory: backend
+        run: xvfb-run -a -s "-screen 0 1366x900x24" python scripts/test_all.py  # a screen for the visible browser, as on the server
+      - name: Screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: e2e-screenshots
+          path: backend/tests_e2e/artifacts/
+          if-no-files-found: ignore
+
+  server-image:
+    name: Server image (Docker)
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Build and test the image
+        working-directory: backend
+        env:
+          JOBBOT_DOCKER_TEST: "1"
+        run: python -m unittest tests_e2e.test_docker -v
